@@ -5590,3 +5590,38 @@ SyntaxError: invalid syntax
 [2026-01-16T15:59:38.468+0000] {logging_mixin.py:188} INFO - [2026-01-16T15:59:38.467+0000] {dag.py:3036} INFO - Sync 1 DAGs
 [2026-01-16T15:59:38.485+0000] {logging_mixin.py:188} INFO - [2026-01-16T15:59:38.484+0000] {dag.py:3823} INFO - Setting next_dagrun for eta_pipeline_dag to None, run_after=None
 [2026-01-16T15:59:38.514+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/eta_pipeline_dag.py took 0.210 seconds
+[2026-01-16T16:00:08.724+0000] {processor.py:161} INFO - Started process (PID=1126) to work on /opt/airflow/dags/eta_pipeline_dag.py
+[2026-01-16T16:00:08.726+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/eta_pipeline_dag.py for tasks to queue
+[2026-01-16T16:00:08.727+0000] {logging_mixin.py:188} INFO - [2026-01-16T16:00:08.727+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/eta_pipeline_dag.py
+[2026-01-16T16:00:08.851+0000] {processor.py:840} INFO - DAG(s) 'eta_pipeline_dag' retrieved from /opt/airflow/dags/eta_pipeline_dag.py
+[2026-01-16T16:00:08.898+0000] {logging_mixin.py:188} INFO - [2026-01-16T16:00:08.897+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T16:00:08.918+0000] {logging_mixin.py:188} INFO - [2026-01-16T16:00:08.918+0000] {dag.py:3823} INFO - Setting next_dagrun for eta_pipeline_dag to None, run_after=None
+[2026-01-16T16:00:08.960+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/eta_pipeline_dag.py took 0.242 seconds
+[2026-01-16T16:00:39.379+0000] {processor.py:161} INFO - Started process (PID=1131) to work on /opt/airflow/dags/eta_pipeline_dag.py
+[2026-01-16T16:00:39.381+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/eta_pipeline_dag.py for tasks to queue
+[2026-01-16T16:00:39.383+0000] {logging_mixin.py:188} INFO - [2026-01-16T16:00:39.383+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/eta_pipeline_dag.py
+[2026-01-16T16:00:39.581+0000] {processor.py:840} INFO - DAG(s) 'eta_pipeline_dag' retrieved from /opt/airflow/dags/eta_pipeline_dag.py
+[2026-01-16T16:00:39.646+0000] {logging_mixin.py:188} INFO - [2026-01-16T16:00:39.646+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T16:00:39.671+0000] {logging_mixin.py:188} INFO - [2026-01-16T16:00:39.670+0000] {dag.py:3823} INFO - Setting next_dagrun for eta_pipeline_dag to None, run_after=None
+[2026-01-16T16:00:39.708+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/eta_pipeline_dag.py took 0.339 seconds
+[2026-01-16T16:01:09.780+0000] {processor.py:161} INFO - Started process (PID=1136) to work on /opt/airflow/dags/eta_pipeline_dag.py
+[2026-01-16T16:01:09.783+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/eta_pipeline_dag.py for tasks to queue
+[2026-01-16T16:01:09.786+0000] {logging_mixin.py:188} INFO - [2026-01-16T16:01:09.785+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/eta_pipeline_dag.py
+[2026-01-16T16:01:10.045+0000] {processor.py:840} INFO - DAG(s) 'eta_pipeline_dag' retrieved from /opt/airflow/dags/eta_pipeline_dag.py
+[2026-01-16T16:01:10.091+0000] {logging_mixin.py:188} INFO - [2026-01-16T16:01:10.091+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T16:01:10.115+0000] {logging_mixin.py:188} INFO - [2026-01-16T16:01:10.115+0000] {dag.py:3823} INFO - Setting next_dagrun for eta_pipeline_dag to None, run_after=None
+[2026-01-16T16:01:10.155+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/eta_pipeline_dag.py took 0.381 seconds
+[2026-01-16T16:01:40.256+0000] {processor.py:161} INFO - Started process (PID=1141) to work on /opt/airflow/dags/eta_pipeline_dag.py
+[2026-01-16T16:01:40.257+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/eta_pipeline_dag.py for tasks to queue
+[2026-01-16T16:01:40.259+0000] {logging_mixin.py:188} INFO - [2026-01-16T16:01:40.258+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/eta_pipeline_dag.py
+[2026-01-16T16:01:40.374+0000] {processor.py:840} INFO - DAG(s) 'eta_pipeline_dag' retrieved from /opt/airflow/dags/eta_pipeline_dag.py
+[2026-01-16T16:01:40.414+0000] {logging_mixin.py:188} INFO - [2026-01-16T16:01:40.414+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T16:01:40.431+0000] {logging_mixin.py:188} INFO - [2026-01-16T16:01:40.431+0000] {dag.py:3823} INFO - Setting next_dagrun for eta_pipeline_dag to None, run_after=None
+[2026-01-16T16:01:40.468+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/eta_pipeline_dag.py took 0.220 seconds
+[2026-01-16T16:02:10.610+0000] {processor.py:161} INFO - Started process (PID=1146) to work on /opt/airflow/dags/eta_pipeline_dag.py
+[2026-01-16T16:02:10.612+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/eta_pipeline_dag.py for tasks to queue
+[2026-01-16T16:02:10.613+0000] {logging_mixin.py:188} INFO - [2026-01-16T16:02:10.613+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/eta_pipeline_dag.py
+[2026-01-16T16:02:10.750+0000] {processor.py:840} INFO - DAG(s) 'eta_pipeline_dag' retrieved from /opt/airflow/dags/eta_pipeline_dag.py
+[2026-01-16T16:02:10.798+0000] {logging_mixin.py:188} INFO - [2026-01-16T16:02:10.798+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T16:02:10.817+0000] {logging_mixin.py:188} INFO - [2026-01-16T16:02:10.816+0000] {dag.py:3823} INFO - Setting next_dagrun for eta_pipeline_dag to None, run_after=None
+[2026-01-16T16:02:10.841+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/eta_pipeline_dag.py took 0.236 seconds

@@ -9,3 +9,7 @@ env/
 spark_env
 
 .env
+
+data_ready_for_ml.parquet
+
+data
