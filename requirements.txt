@@ -10,3 +10,8 @@ scikit-learn
 python-dotenv
 psycopg2-binary
 apache-airflow
+sqlalchemy 
+fastapi
+uvicorn
+bcrypt
+python-jose

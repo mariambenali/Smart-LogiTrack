@@ -1,5 +1,6 @@
 from airflow import DAG
 from airflow.operators.python import PythonOperator
+from pyspark.sql import SparkSession
 from datetime import datetime
 
 
