@@ -1,4 +1,5 @@
 data/dataset.parquet
+data_ready_for_ml.parquet
 
 spark_env
 
@@ -6,3 +7,5 @@ venv/
 .venv/
 env/
 spark_env
+
+.env
